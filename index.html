@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruleta de Vocabulario en Inglés</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎡 Ruleta de Vocabulario en Inglés</h1>
+
+    <div class="container">
+        <div class="pointer">▼</div>
+
+        <canvas id="wheelCanvas" width="500" height="500"></canvas>
+
+        <br>
+
+        <button id="spinBtn">
+            Girar Ruleta
+        </button>
+
+        <h2 id="selectedWord">
+            Palabra seleccionada: -
+        </h2>
+
+        <button id="speakBtn">
+            🔊 Escuchar palabra
+        </button>
+
+        <button id="micBtn">
+            🎤 Pronunciar palabra
+        </button>
+
+        <h3 id="result"></h3>
+
+        <div class="score">
+            <p>Puntaje: <span id="score">0</span></p>
+            <p>Aciertos: <span id="correct">0</span></p>
+            <p>Errores: <span id="wrong">0</span></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
